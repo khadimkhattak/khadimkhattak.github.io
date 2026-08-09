@@ -3,237 +3,80 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Khadim Khattak - Professional Accountant and QuickBooks Specialist providing accounting, bookkeeping, payroll, reconciliation, financial reporting, QuickBooks setup, customization, integration and staff training.">
-<meta name="keywords" content="Khadim Khattak, QuickBooks Accountant, Accounting Services, Bookkeeping, Payroll, Bank Reconciliation, Financial Reporting, QuickBooks Setup, QuickBooks Training, Karachi">
-<meta name="author" content="Khadim Khattak">
-<title>Khadim Khattak | Independent Accounting & QuickBooks Consultant</title>
-<style>
-:root{--navy:#081b33;--navy2:#102c4d;--blue:#1268a9;--cyan:#19a7cf;--light:#f5f8fc;--text:#1f3348;--muted:#65778a;--white:#fff;--line:#e3eaf1}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,Arial,Helvetica,sans-serif;color:var(--text);line-height:1.65;background:#fff}
-a{text-decoration:none;color:inherit}
-.container{width:min(1140px,92%);margin:auto}
-header{background:rgba(8,27,51,.97);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 4px 18px rgba(0,0,0,.12)}
-.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between}
-.logo{font-weight:850;font-size:20px;letter-spacing:.2px}.logo span{color:#4bc6ed}
-nav{display:flex;gap:27px}nav a{font-size:14px;color:#dce8f4}nav a:hover{color:#5ed0f1}
-.hero{color:#fff;background:radial-gradient(circle at 85% 20%,#1a679b 0,#102f52 35%,#081b33 75%);padding:92px 0 85px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center}
-.eyebrow{display:inline-block;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);padding:8px 14px;border-radius:999px;font-size:13px;margin-bottom:19px}
-h1{font-size:52px;line-height:1.08;letter-spacing:-1.2px;margin-bottom:20px}
-.hero p{font-size:18px;max-width:710px;color:#d9e7f3}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:8px;font-weight:750;border:1px solid transparent;cursor:pointer}
-.primary{background:#fff;color:var(--navy)}.secondary{border-color:rgba(255,255,255,.35);color:#fff}
-.hero-card{background:#fff;color:var(--text);padding:30px;border-radius:18px;box-shadow:0 25px 55px rgba(0,0,0,.25)}
-.hero-card h3{color:var(--navy);font-size:20px;margin-bottom:14px}.hero-card li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.hero-card li:last-child{border:0}
-section{padding:78px 0}.section-head{text-align:center;max-width:780px;margin:0 auto 44px}.section-head h2{font-size:35px;line-height:1.2;color:var(--navy);margin-bottom:10px}.section-head p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}
-.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:26px;box-shadow:0 8px 25px rgba(18,53,84,.055)}
-.card:hover{transform:translateY(-2px);transition:.2s;box-shadow:0 13px 30px rgba(18,53,84,.09)}
-.icon{font-size:30px}.card h3{color:var(--navy);font-size:18px;margin:11px 0 7px}.card p{font-size:14px;color:var(--muted)}
-.alt{background:var(--light)}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about h2{font-size:35px;color:var(--navy);line-height:1.2;margin-bottom:15px}.about p{color:var(--muted);margin-bottom:13px}
-.checks{margin-top:17px}.checks li{list-style:none;margin:9px 0;font-size:14px}.checks li:before{content:"✓";font-weight:900;color:var(--blue);margin-right:9px}
-.profile-card{background:linear-gradient(145deg,#0b2340,#124e79);color:#fff;border-radius:20px;padding:35px;box-shadow:0 20px 40px rgba(8,27,51,.18)}.profile-card .initial{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--blue);font-size:30px;font-weight:900;margin-bottom:20px}.profile-card h3{font-size:25px}.profile-card p{color:#d7e7f2;margin-top:6px}
-.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.skill{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;text-align:center;font-weight:700;color:var(--navy);font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px}.num{width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:900;margin-bottom:13px}.step h3{color:var(--navy);font-size:17px;margin-bottom:5px}.step p{font-size:14px;color:var(--muted)}
-.faq{max-width:900px;margin:auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:17px 20px}.faq summary{font-weight:750;color:var(--navy);cursor:pointer}.faq p{color:var(--muted);font-size:14px;margin-top:10px}
-.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px}.contact-box{background:var(--navy);color:#fff;border-radius:18px;padding:34px}.contact-box h2{font-size:31px;line-height:1.2;margin-bottom:14px}.contact-box>p{color:#d4e3ef;margin-bottom:18px}.contact-item{padding:13px 0;border-top:1px solid rgba(255,255,255,.15);font-size:14px}.contact-item strong{display:block;color:#fff;margin-bottom:2px}.contact-item a{color:#8eddf4}
-.form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px}.form h3{font-size:23px;color:var(--navy);margin-bottom:18px}.field{margin-bottom:14px}.field label{display:block;font-size:13px;font-weight:750;margin-bottom:5px}.field input,.field textarea,.field select{width:100%;padding:12px 13px;border:1px solid #d4dee8;border-radius:8px;font:inherit;color:var(--text);background:#fff}.field textarea{min-height:115px;resize:vertical}.submit{background:var(--blue);color:#fff;border:0;width:100%}
-footer{background:#061528;color:#b9c9d9;padding:28px 0;font-size:13px}.footer{display:flex;justify-content:space-between;gap:20px}
-.float-wa{position:fixed;right:18px;bottom:18px;background:#19a86b;color:#fff;padding:12px 17px;border-radius:999px;font-weight:800;box-shadow:0 8px 25px rgba(0,0,0,.2);z-index:40}
-@media(max-width:850px){nav{display:none}.hero-grid,.about,.contact{grid-template-columns:1fr}.hero{padding:70px 0}h1{font-size:42px}.grid{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:540px){section{padding:58px 0}.grid,.skills,.steps{grid-template-columns:1fr}h1{font-size:36px}.hero p{font-size:16px}.footer{flex-direction:column}.float-wa{right:12px;bottom:12px}}
+<title>Khadim Khattak | Accounting & QuickBooks</title>
 
-.profile-photo-card{padding:18px;overflow:hidden}
-.profile-photo-card img{width:100%;display:block;border-radius:13px;aspect-ratio:1/1;object-fit:cover;object-position:center}
-.photo-caption{padding:14px 5px 4px}
-.photo-caption h3{margin-bottom:2px}
-.photo-caption p{font-size:13px;color:#65778a}
-.about-photo{width:100%;max-height:420px;object-fit:cover;object-position:center;border-radius:15px;margin-bottom:20px}
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f8fc;color:#172b4d}
+header{background:#081b33;color:white;padding:25px;text-align:center}
+header h1{font-size:32px}
+header span{color:#36bdf5}
+.hero{background:linear-gradient(135deg,#0b3764,#087fb5);color:white;text-align:center;padding:70px 20px}
+.hero h2{font-size:42px;margin-bottom:20px}
+.hero p{font-size:18px;max-width:700px;margin:auto;line-height:1.7}
+.container{max-width:1000px;margin:auto;padding:40px 20px}
+h2{text-align:center;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:25px;border-radius:15px;box-shadow:0 5px 20px #0001}
+.card h3{margin-bottom:12px;color:#087fb5}
+.contact{text-align:center;background:#081b33;color:white;padding:50px 20px}
+.btn{display:inline-block;background:white;color:#087fb5;padding:14px 25px;border-radius:8px;text-decoration:none;margin-top:20px;font-weight:bold}
+footer{text-align:center;padding:20px;background:#061426;color:white}
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="container nav">
-<a class="logo" href="#home">Khadim <span>Khattak</span></a>
-<nav>
-<a href="#services">Services</a>
-<a href="#about">About</a>
-<a href="#expertise">Expertise</a>
-<a href="#process">Process</a>
-<a href="#faq">FAQ</a>
-<a href="#contact">Contact</a>
-</nav>
-</div>
+<h1>Khadim <span>Khattak</span></h1>
+<p>Accounting & QuickBooks Consulting Services</p>
 </header>
 
-<main>
-<section class="hero" id="home">
-<div class="container hero-grid">
-<div>
-<div class="eyebrow">Independent Accounting • QuickBooks Consultant</div>
-<h1>Professional Accounting Solutions Built Around Your Business.</h1>
-<p>I provide independent, part-time accounting and QuickBooks consulting for businesses that need practical expertise without hiring a full-time consultant.</p>
-<div class="buttons">
-<a class="btn primary" href="#contact">Book a Consultation</a>
-<a class="btn secondary" href="https://wa.me/923335534468" target="_blank" rel="noopener">WhatsApp Me</a>
+<section class="hero">
+<h2>Professional Accounting Solutions</h2>
+<p>
+Independent accounting and QuickBooks consulting services
+for businesses that need practical financial expertise.
+</p>
+</section>
+
+<section class="container">
+<h2>My Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Accounting Services</h3>
+<p>Financial reporting, bookkeeping, reconciliations and monthly closing.</p>
 </div>
+
+<div class="card">
+<h3>QuickBooks Consulting</h3>
+<p>QuickBooks setup, troubleshooting, bookkeeping and financial reports.</p>
 </div>
-<div class="hero-card profile-photo-card">
-<img src="khadim-khattak-profile.png" alt="Khadim Khattak - Independent Accounting and QuickBooks Consultant">
-<div class="photo-caption">
-<h3>Khadim Khattak</h3>
-<p>Independent Accounting & QuickBooks Consultant</p>
+
+<div class="card">
+<h3>Financial Reporting</h3>
+<p>Profit & Loss, Trial Balance, Cash Reports and management reporting.</p>
 </div>
+
+<div class="card">
+<h3>Tax & Compliance</h3>
+<p>Support for sales tax, withholding tax and accounting documentation.</p>
 </div>
+
 </div>
 </section>
 
-<section id="services">
-<div class="container">
-<div class="section-head">
-<h2>Professional Services</h2>
-<p>Part-time and project-based consulting designed to match your company’s structure, workflow and reporting requirements.</p>
-</div>
-<div class="grid">
-<div class="card"><div class="icon">📘</div><h3>QuickBooks Setup</h3><p>Complete setup of company accounts, chart of accounts, customers, vendors, products, taxes and accounting workflows.</p></div>
-<div class="card"><div class="icon">⚙️</div><h3>Customization & Integration</h3><p>Configure QuickBooks around your specific requirements and assist with compatible software and workflow integrations.</p></div>
-<div class="card"><div class="icon">📥</div><h3>Data Migration</h3><p>Organize and migrate existing accounting information into a structured QuickBooks environment with appropriate checks.</p></div>
-<div class="card"><div class="icon">📊</div><h3>Financial Reporting</h3><p>Profit & Loss, Trial Balance, Balance Sheet, receivables, payables and management reports for better decisions.</p></div>
-<div class="card"><div class="icon">🏦</div><h3>Bank Reconciliation</h3><p>Reconcile bank records with the books and identify outstanding, missing or incorrectly recorded transactions.</p></div>
-<div class="card"><div class="icon">💼</div><h3>Bookkeeping</h3><p>Accurate transaction recording, invoicing, accounts payable, accounts receivable and monthly accounting support.</p></div>
-<div class="card"><div class="icon">👥</div><h3>Payroll</h3><p>Payroll preparation and accounting support for organized employee records, salary processing and reporting.</p></div>
-<div class="card"><div class="icon">🎓</div><h3>Staff Training</h3><p>Practical, role-based QuickBooks training so your own staff can confidently operate the system.</p></div>
-<div class="card"><div class="icon">📅</div><h3>Monthly & Year-End Closing</h3><p>Support for reconciliations, closing entries, financial statements and organized period-end accounting.</p></div>
-</div>
-</div>
+<section class="contact">
+<h2>Let's Work Together</h2>
+<p>Professional accounting support for your business.</p>
+<a class="btn" href="mailto:khadim@example.com">Contact Me</a>
 </section>
-
-<section class="alt" id="about">
-<div class="container about">
-<div>
-<h2>About Khadim Khattak</h2>
-<p>I am an independent accounting professional and QuickBooks consultant focused on practical accounting systems, accurate records and useful management reporting.</p>
-<p>My experience covers day-to-day accounting, payroll, reconciliations, financial statements, tax-related accounting support, month-end/year-end closing and accounting software including QuickBooks and SAP.</p>
-<p>For businesses implementing or improving QuickBooks, I understand your existing process, recommend a suitable setup, configure workflows around your requirements, train your staff and provide practical consulting support.</p>
-<ul class="checks">
-<li>Accounting & bookkeeping</li>
-<li>QuickBooks & SAP experience</li>
-<li>Payroll and employee accounting</li>
-<li>Bank and ledger reconciliations</li>
-<li>Financial statements and management reports</li>
-<li>Month-end and year-end closing support</li>
-</ul>
-</div>
-<div class="profile-card">
-<img class="about-photo" src="khadim-khattak-profile.png" alt="Khadim Khattak - Accounting Consultant">
-<h3>Khadim Khattak</h3>
-<p>Independent Accounting & QuickBooks Consultant</p>
-<br>
-<p><strong>Focus:</strong> Accurate accounting, efficient systems, clear reporting and practical staff training.</p>
-</div>
-</div>
-</section>
-
-<section id="expertise">
-<div class="container">
-<div class="section-head"><h2>Areas of Expertise</h2><p>Professional capabilities that can be combined into a complete accounting solution for your business.</p></div>
-<div class="skills">
-<div class="skill">QuickBooks</div><div class="skill">SAP</div><div class="skill">Bookkeeping</div><div class="skill">Payroll</div>
-<div class="skill">Bank Reconciliation</div><div class="skill">Accounts Payable</div><div class="skill">Accounts Receivable</div><div class="skill">Financial Reporting</div>
-<div class="skill">Profit & Loss</div><div class="skill">Trial Balance</div><div class="skill">Month-End Closing</div><div class="skill">Year-End Closing</div>
-<div class="skill">Tax Accounting Support</div><div class="skill">Management Reporting</div><div class="skill">System Training</div><div class="skill">Process Improvement</div>
-</div>
-</div>
-</section>
-
-<section class="alt" id="process">
-<div class="container">
-<div class="section-head"><h2>How I Work</h2><p>A simple process to deliver a solution that fits your business rather than forcing your business into a generic setup.</p></div>
-<div class="steps">
-<div class="step"><div class="num">1</div><h3>Understand</h3><p>Review your company structure, current accounting process and reporting requirements.</p></div>
-<div class="step"><div class="num">2</div><h3>Configure</h3><p>Set up and customize QuickBooks, accounts and workflows according to the agreed requirements.</p></div>
-<div class="step"><div class="num">3</div><h3>Train</h3><p>Train your own staff according to their roles and responsibilities.</p></div>
-<div class="step"><div class="num">4</div><h3>Support</h3><p>Provide practical guidance, troubleshooting and accounting/system support after implementation.</p></div>
-</div>
-</div>
-</section>
-
-<section id="faq">
-<div class="container">
-<div class="section-head"><h2>Frequently Asked Questions</h2><p>Common questions from businesses looking for accounting and QuickBooks support.</p></div>
-<div class="faq">
-<details><summary>Can you customize QuickBooks according to our company requirements?</summary><p>Yes. The setup can be structured around your chart of accounts, customers, vendors, products, reporting needs, workflow and internal responsibilities.</p></details>
-<details><summary>Can you integrate QuickBooks with our existing software?</summary><p>I can assess your current systems and assist with compatible integrations and accounting workflows, subject to the capabilities of the software involved.</p></details>
-<details><summary>Will you train our own staff?</summary><p>Yes. Staff training is a key part of the service. Training can be tailored to accounts, sales, purchase, inventory, payroll and management users.</p></details>
-<details><summary>Can you migrate our existing accounting data?</summary><p>Yes. Existing data can be reviewed, organized and migrated where technically supported, with appropriate reconciliation checks.</p></details>
-<details><summary>Can you prepare management reports?</summary><p>Yes. Reports can include Profit & Loss, Trial Balance, Balance Sheet, receivables, payables and other management reports based on your requirements.</p></details>
-<details><summary>Do you provide ongoing consulting support?</summary><p>Yes. Part-time or project-based QuickBooks guidance, troubleshooting, accounting assistance and process support can be arranged.</p></details>
-</div>
-</div>
-</section>
-
-<section class="alt" id="contact">
-<div class="container contact">
-<div class="contact-box">
-<h2>Let's Discuss Your Accounting Requirements</h2>
-<p>Whether you need QuickBooks consulting, accounting process improvement, customized reporting or staff training, send me your requirements.</p>
-<div class="contact-item"><strong>Email</strong><a href="mailto:Khadimkhattak29@gmail.com">Khadimkhattak29@gmail.com</a></div>
-<div class="contact-item"><strong>Phone</strong><a href="tel:+923335534468">+92 333 5534468</a></div>
-<div class="contact-item"><strong>WhatsApp</strong><a href="https://wa.me/923335534468" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
-<div class="contact-item"><strong>Service Area</strong>Pakistan • Remote / Online Support</div>
-</div>
-
-<form class="form" onsubmit="sendMail(event)">
-<h3>Book a Consultation</h3>
-<div class="field"><label for="name">Your Name</label><input id="name" required></div>
-<div class="field"><label for="email">Email Address</label><input id="email" type="email" required></div>
-<div class="field"><label for="company">Company / Business</label><input id="company"></div>
-<div class="field"><label for="service">Service Required</label>
-<select id="service">
-<option>QuickBooks Setup & Customization</option>
-<option>QuickBooks Integration</option>
-<option>Bookkeeping & Accounting</option>
-<option>Payroll</option>
-<option>Bank Reconciliation</option>
-<option>Financial Reporting</option>
-<option>Staff Training</option>
-<option>Other</option>
-</select></div>
-<div class="field"><label for="message">Your Requirements</label><textarea id="message" required placeholder="Tell me about your company and what you need..."></textarea></div>
-<button class="btn submit" type="submit">Send Enquiry</button>
-</form>
-</div>
-</section>
-</main>
-
-<a class="float-wa" href="https://wa.me/923335534468" target="_blank" rel="noopener">💬 WhatsApp</a>
 
 <footer>
-<div class="container footer">
-<div>© 2026 Khadim Khattak. All rights reserved.</div>
-<div>Independent Consulting • Accounting • QuickBooks • Training</div>
-</div>
+<p>© 2026 Khadim Khattak. All Rights Reserved.</p>
 </footer>
 
-<script>
-function sendMail(e){
- e.preventDefault();
- const n=document.getElementById('name').value;
- const em=document.getElementById('email').value;
- const c=document.getElementById('company').value;
- const s=document.getElementById('service').value;
- const m=document.getElementById('message').value;
- const subject=encodeURIComponent("Accounting Service Enquiry - "+s);
- const body=encodeURIComponent(
- "Name: "+n+"\nEmail: "+em+"\nCompany: "+c+"\nService: "+s+"\n\nRequirements:\n"+m
- );
- window.location.href="mailto:Khadimkhattak29@gmail.com?subject="+subject+"&body="+body;
-}
-</script>
 </body>
 </html>
